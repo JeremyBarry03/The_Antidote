@@ -63,7 +63,7 @@
    <p class="comparison-note sr-only" id="comparison-note">Errors below ETAs are minutes vs actual arrival.</p></div>
   </section><section id="live-feed" class="live-feed"><header class="section-bar feed-bar"><h2 id="feed-title">Live data feed</h2><span id="feed-status" class="feed-status" role="status">Connecting</span></header><div id="feed-content" class="feed-table-wrap"><table><thead><tr><th title="Measurement time in UTC">Time</th><th title="Speed over ground, knots" aria-label="Speed in knots">Speed</th><th>Longitude</th><th>Latitude</th><th title="Direction of travel over ground, degrees" aria-label="Angle in degrees">Angle</th><th title="Reported AIS vessel type" aria-label="Reported AIS vessel type">Type</th></tr></thead><tbody id="feed-body"></tbody></table><div id="feed-empty" class="feed-empty">Loading received ship reports…</div></div></section></aside>
  <!-- end replay panels -->
- <section class="analytics-grid analytics-featured" aria-label="Model comparison">
+ <section id="graphs" class="analytics-grid analytics-featured" aria-label="Model comparison">
   <section id="paired-impact" class="graph-panel insight-panel" aria-labelledby="paired-impact-title">
    <header class="section-bar feed-bar"><h2 id="paired-impact-title">Poisoning impact</h2></header>
    <div class="insight-body">
@@ -109,7 +109,7 @@
  <div id="error" class="error" role="alert" hidden><span></span><button id="retry">Retry</button></div>
 </main>
 </div>
-<footer class="project-footer"><span>Historical AIS · Research prototype</span><nav aria-label="Footer navigation"><a href="https://github.com/JeremyBarry03/The_Antidote">Replay</a><a href="/overview/" target="_blank" rel="noopener">Overview<span class="sr-only"> (opens in a new tab)</span></a></nav></footer>
+<footer class="project-footer"><span>Historical AIS · Research prototype</span><nav aria-label="Footer navigation"><a href="#graphs">Replay</a><a href="/overview/" target="_blank" rel="noopener">Overview<span class="sr-only"> (opens in a new tab)</span></a></nav></footer>
 <div id="map-backdrop" hidden aria-hidden="true"></div>
 <dialog id="method-dialog" aria-labelledby="method-title" aria-describedby="method-description"><div class="dialog-title"><h2 id="method-title"></h2><button id="close-dialog" aria-label="Close explanation">×</button></div><p id="method-description"></p><p class="dialog-note">Controls transform replay inputs before inference. Source data, model artifacts and actual crossing times are preserved.</p></dialog>
 <span id="announcement" class="sr-only" role="status"></span>

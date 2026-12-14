@@ -170,3 +170,4 @@ button:focus-visible,input:focus-visible,summary:focus-visible,[tabindex="0"]:fo
 .replay-notice h2 { margin: 0; font-size: clamp(16px, 2vw, 22px); }
 .replay-notice p { margin: 12px 0 0; color: var(--muted); }
 .replay-notice a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+#graphs { scroll-margin-top: 24px; }
