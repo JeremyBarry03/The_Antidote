@@ -157,3 +157,16 @@ button:focus-visible,input:focus-visible,summary:focus-visible,[tabindex="0"]:fo
  .ship-marker[data-arrival-phase]>svg{transform:none}
  .ship-marker[data-arrival-phase]::after{display:none}
 }
+
+.replay-notice {
+  grid-column: 1 / -1;
+  padding: clamp(32px, 6vw, 88px) 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-panel);
+  text-align: center;
+  line-height: 1.6;
+}
+.replay-notice h2 { margin: 0; font-size: clamp(16px, 2vw, 22px); }
+.replay-notice p { margin: 12px 0 0; color: var(--muted); }
+.replay-notice a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }

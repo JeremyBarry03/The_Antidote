@@ -25,3 +25,4 @@ Frontend/node_modules/
 # Local hosting state and generated static overview copy.
 .netlify/
 /Frontend/tracking/overview/
+/Frontend/dist/

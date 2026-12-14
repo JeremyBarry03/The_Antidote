@@ -1,6 +1,6 @@
 [build]
   base = "Frontend"
-  publish = "tracking"
+  publish = "dist"
   command = ""
 
 [build.environment]
